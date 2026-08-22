@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+instance/
+models/
+data/
+*.pth
+*.pt
+*.db
+results/
+*.egg-info/
+*.pyc
+env/
